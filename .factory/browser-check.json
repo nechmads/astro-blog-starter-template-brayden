@@ -1,0 +1,5 @@
+{
+  "path": "/",
+  "expectedText": "the value of the PUBLIC_FACTORY_BADGE_TEXT environment variable, rendered as a small pill-shaped badge directly below the homepage introduction paragraph",
+  "screenshotName": "homepage-badge.png"
+}
