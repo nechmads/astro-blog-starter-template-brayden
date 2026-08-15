@@ -3,6 +3,8 @@ import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+
+const badgeText = import.meta.env.PUBLIC_FACTORY_BADGE_TEXT;
 ---
 
 <!doctype html>
@@ -19,6 +21,7 @@ import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 				template serves as a lightweight, minimally-styled starting point for anyone looking to build
 				a personal website, blog, or portfolio with Astro.
 			</p>
+			{badgeText?.trim() && <p class="badge">{badgeText}</p>}
 			<p>
 				This template comes with a few integrations already configured in your
 				<code>astro.config.mjs</code> file. You can customize your setup with
@@ -48,3 +51,20 @@ import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 		<Footer />
 	</body>
 </html>
+
+<style>
+	.badge {
+		display: inline-block;
+		max-width: 100%;
+		margin: 0 0 1em;
+		padding: 0.25em 0.85em;
+		border: 1px solid var(--accent);
+		border-radius: 999px;
+		background: rgb(var(--gray-light));
+		color: rgb(var(--black));
+		font-size: 0.85em;
+		line-height: 1.5;
+		overflow-wrap: break-word;
+		word-break: break-word;
+	}
+</style>
