@@ -14,6 +14,7 @@ import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 		<Header />
 		<main>
 			<h1>🧑‍🚀 Hello, Astronaut!</h1>
+			<p id="dev-credit" style="font-size: 0.85rem; cursor: pointer; opacity: 0.7;">developed by Shahar</p>
 			<p>
 				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
 				template serves as a lightweight, minimally-styled starting point for anyone looking to build
@@ -48,3 +49,10 @@ import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 		<Footer />
 	</body>
 </html>
+
+<script>
+	const el = document.getElementById('dev-credit');
+	el?.addEventListener('click', () => {
+		el.textContent = 'And far far away labs';
+	});
+</script>
