@@ -14,6 +14,7 @@ import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 		<Header />
 		<main>
 			<h1>🧑‍🚀 Hello, Astronaut!</h1>
+			<button type="button" class="hero-credit" id="hero-credit">developed by Shahar</button>
 			<p>
 				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
 				template serves as a lightweight, minimally-styled starting point for anyone looking to build
@@ -48,3 +49,34 @@ import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 		<Footer />
 	</body>
 </html>
+
+<style>
+	.hero-credit {
+		display: inline-block;
+		margin: 0 0 1rem;
+		padding: 0.15rem 0.5rem;
+		font-size: 0.85rem;
+		font-family: inherit;
+		color: rgb(var(--gray-dark));
+		background: none;
+		border: 1px solid rgb(var(--gray-light));
+		border-radius: 4px;
+		cursor: pointer;
+	}
+
+	.hero-credit:hover {
+		background: rgb(var(--gray-light));
+	}
+
+	.hero-credit:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: 2px;
+	}
+</style>
+
+<script>
+	const heroCredit = document.getElementById('hero-credit');
+	heroCredit?.addEventListener('click', () => {
+		heroCredit.textContent = 'And far far away labs';
+	});
+</script>
